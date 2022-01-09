@@ -1,6 +1,24 @@
 Utility for controlling the grid cell size of an element.
 
-| Name       | Size  | Pixels   |
+## Usage
+The new `unit` utility can be used to adjust the relative sizing for an individual element and its children. This can be useful for creating different size variants of a component.
+
+```html
+<div class="w-5 h-5 flex flex-col items-center justify-center">
+  <!-- Normal scaling -->
+  <button class="px-1/2 py-1/8 min-w-5 rounded-1/4 bg-gray-600 text-white">
+    Button
+  </button>
+
+  <!-- Scaled 3/4 of original size -->
+  <button class="px-1/2 py-1/8 min-w-5 rounded-1/4 bg-gray-600 text-white unit-3/4">
+    Button 3/4
+  </button>
+</div>
+```
+
+## Classes
+| Class      | Size  | Pixels   |
 | ---------- | ----- | -------- |
 | unit-1/8   | 0.125 | 3px      |
 | unit-2/8   | 0.25  | 6px      |
@@ -41,20 +59,3 @@ Utility for controlling the grid cell size of an element.
 | unit-2-3/4 | 2.75  | 66px     |
 | unit-2-1/2 | 2.5   | 60px     |
 | unit-3     | 3     | 72px     |
-
-## Usage
-The new `unit` utility can be used to adjust the relative sizing for an individual element and its children. This can be useful for creating different size variants of a component.
-
-```html
-<div class="w-5 h-5 flex flex-col items-center justify-center">
-  <!-- Normal scaling -->
-  <button class="px-1/2 py-1/8 min-w-5 rounded-1/4 bg-gray-600 text-white">
-    Button
-  </button>
-
-  <!-- Scaled 3/4 of original size -->
-  <button class="px-1/2 py-1/8 min-w-5 rounded-1/4 bg-gray-600 text-white unit-3/4">
-    Button 3/4
-  </button>
-</div>
-```
