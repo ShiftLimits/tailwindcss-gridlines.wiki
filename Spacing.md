@@ -17,7 +17,7 @@ We generate a proportional spacing scale as fractions of the base grid cell size
 | 7/8    | 0.875 | 21px     |
 | 1/5    | 0.2   | 4.8px    |
 | 2/5    | 0.4   | 9.6px    |
-| 3/5    | 0.5   | 14.4px   |
+| 3/5    | 0.6   | 14.4px   |
 | 4/5    | 0.8   | 19.12px  |
 | 1/4    | 0.25  | 6px      |
 | 2/4    | 0.5   | 12px     |
