@@ -1,4 +1,3 @@
-# Unit
 Utility for controlling the grid cell size of an element.
 
 | Name       | Size  | Pixels   |
