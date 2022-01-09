@@ -41,8 +41,11 @@ module.exports = {
 ## New Utilities
 ### Unit
 - *See [unit documentation](Unit)*
+Utility for controlling the grid cell size of an element.
+
 ### Gridlines
-- *See [gridlines documentation]()*
+- *See [gridlines documentation](Gridlines)*
+Overlay a grid to help visually aid the design process.
 
 ## Changed Utilities
 Below is a list of utilities affected by the new spacing scale.
