@@ -29,7 +29,7 @@ The new `unit` utility can be used to adjust the relative sizing for an individu
 | unit-7/8   | 0.875 | 21px     |
 | unit-1/5   | 0.2   | 4.8px    |
 | unit-2/5   | 0.4   | 9.6px    |
-| unit-3/5   | 0.5   | 14.4px   |
+| unit-3/5   | 0.6   | 14.4px   |
 | unit-4/5   | 0.8   | 19.12px  |
 | unit-1/4   | 0.25  | 6px      |
 | unit-2/4   | 0.5   | 12px     |
