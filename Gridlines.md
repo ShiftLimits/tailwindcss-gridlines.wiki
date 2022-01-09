@@ -10,11 +10,11 @@ The grid will be sized according to your base grid cell size. Each subdivision u
 | Class              | Preview                                                           |
 | ------------------ | ----------------------------------------------------------------- |
 | gridlines-dots     | <img src="https://raw.githubusercontent.com/ShiftLimits/tailwindcss-gridlines/main/docs/images/gridlines-dots-preview.png" width="520">    |
-| gridlines-unit     | <img src="docs/images/gridlines-unit-preview.png" width="520">    |
-| gridlines-thirds   | <img src="docs/images/gridlines-thirds-preview.png" width="520">  |
-| gridlines-quads    | <img src="docs/images/gridlines-quads-preview.png" width="520">   |
-| gridlines-fifths   | <img src="docs/images/gridlines-fifths-preview.png" width="520">  |
-| gridlines-octs     | <img src="docs/images/gridlines-octs-preview.png" width="520">    |
+| gridlines-unit     | <img src="https://raw.githubusercontent.com/ShiftLimits/tailwindcss-gridlines/main/docs/images/gridlines-unit-preview.png" width="520">    |
+| gridlines-thirds   | <img src="https://raw.githubusercontent.com/ShiftLimits/tailwindcss-gridlines/main/docs/images/gridlines-dots-preview.png" width="520">  |
+| gridlines-quads    | <img src="https://raw.githubusercontent.com/ShiftLimits/tailwindcss-gridlines/main/docs/images/gridlines-quads-preview.png" width="520">   |
+| gridlines-fifths   | <img src="https://raw.githubusercontent.com/ShiftLimits/tailwindcss-gridlines/main/docs/images/gridlines-fifths-preview.png" width="520">  |
+| gridlines-octs     | <img src="https://raw.githubusercontent.com/ShiftLimits/tailwindcss-gridlines/main/docs/images/gridlines-octs-preview.png" width="520">    |
 
 ### Positioning
 
