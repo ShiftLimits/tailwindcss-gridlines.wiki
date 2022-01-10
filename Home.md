@@ -96,13 +96,13 @@ In addition to the [spacing scale values](Spacing), the `inset` utility also inc
 In addition to the [spacing scale values](Spacing), the `translate` utility also includes negative spacing values.
 
 ### Border Radius
-- *See [border radius documentation](Border_Radius)*
+- *See [border radius documentation](Border-Radius)*
 
 ### Border Width
 ### Ring Offset
 ### Ring Width
 ### Line Height / Leading
-- *See [line height documentation](Line_Height)*
+- *See [line height documentation](Line-Height)*
 
 ### Text Indent
-In addition to the [line height values](Line_Height), the `translate` utility also includes negatives of each.
+In addition to the [line height values](Line-Height), the `translate` utility also includes negatives of each.
