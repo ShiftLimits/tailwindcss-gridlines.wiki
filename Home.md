@@ -99,8 +99,14 @@ In addition to the [spacing scale values](Spacing), the `translate` utility also
 - *See [border radius documentation](Border-Radius)*
 
 ### Border Width
+- *See [border width documentation](Border-Width)*
+
 ### Ring Offset
+- *See [ring offset documentation](Ring-Offset)*
+
 ### Ring Width
+- *See [ring width documentation](Ring-Width)*
+
 ### Line Height / Leading
 - *See [line height documentation](Line-Height)*
 
