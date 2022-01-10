@@ -101,6 +101,9 @@ In addition to the [spacing scale values](Spacing), the `translate` utility also
 ### Border Width
 - *See [border width documentation](Border-Width)*
 
+### Stroke Width
+- *See [stroke width documentation](Stroke-Width)*
+
 ### Ring Offset
 - *See [ring offset documentation](Ring-Offset)*
 
