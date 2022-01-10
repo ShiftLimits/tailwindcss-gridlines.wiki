@@ -110,6 +110,12 @@ In addition to the [spacing scale values](Spacing), the `translate` utility also
 ### Ring Width
 - *See [ring width documentation](Ring-Width)*
 
+### Outline Offset
+- *See [outline offset documentation](Outline-Offset)*
+
+### Outline Width
+- *See [outline width documentation](Outline-Width)*
+
 ### Line Height / Leading
 - *See [line height documentation](Line-Height)*
 
