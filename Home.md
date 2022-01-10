@@ -50,16 +50,59 @@ Utility for controlling the grid cell size of an element.
 Overlay a grid to help visually aid the design process.
 
 ## Changed Utilities
-Below is a list of utilities affected by the new spacing scale.
 
-- Spacing
-- Width / Max-Width / Min-Width
-- Height / Max-Height / Min-Height
-- Inset
-- Translate
-- Border Radius
-- Border Width
-- Ring Offset
-- Ring Width
-- Line Height / Leading
-- Text Indent
+### Spacing
+- *See [spacing documentation](Spacing)*
+
+Gridlines is a complete overhaul of the spacing scale in Tailwind CSS.
+
+With vanilla Tailwind, the spacing scale uses decimals and is equivalent to a grid with a base unit size of `4px`. With Gridlines, the spacing scale uses fractions and you define the base unit size that the spacing scale is a fraction of. By default, Gridlines uses a base unit size of `24px`.
+
+Example of the fraction scale from 0 to 1 with a base unit of `24px`:
+
+| Name   | Size  | Pixels   |
+| ------ | ----- | -------- |
+| 0      | 0     | 0px      |
+| px     | 1px   | 1px      |
+| 1/8    | 0.125 | 3px      |
+| 2/8    | 0.25  | 6px      |
+| 3/8    | 0.375 | 9px      |
+| 4/8    | 0.5   | 12px     |
+| 5/8    | 0.625 | 15px     |
+| 6/8    | 0.75  | 18px     |
+| 7/8    | 0.875 | 21px     |
+| 1/5    | 0.2   | 4.8px    |
+| 2/5    | 0.4   | 9.6px    |
+| 3/5    | 0.6   | 14.4px   |
+| 4/5    | 0.8   | 19.12px  |
+| 1/4    | 0.25  | 6px      |
+| 2/4    | 0.5   | 12px     |
+| 3/4    | 0.75  | 18px     |
+| 1/3    | 0.333 | 7.992px  |
+| 2/3    | 0.666 | 16.008px |
+| 1/2    | 0.5   | 12px     |
+| 1      | 1     | 24px     |
+
+### Width / Max-Width / Min-Width
+- *See [width documentation](Width)*
+
+### Height / Max-Height / Min-Height
+- *See [height documentation](Height)*
+
+### Inset
+In addition to the [spacing scale values](Spacing), the `inset` utility also includes negative spacing values.
+
+### Translate
+In addition to the [spacing scale values](Spacing), the `translate` utility also includes negative spacing values.
+
+### Border Radius
+- *See [border radius documentation](Border_Radius)*
+
+### Border Width
+### Ring Offset
+### Ring Width
+### Line Height / Leading
+- *See [line height documentation](Line_Height)*
+
+### Text Indent
+In addition to the [line height values](Line_Height), the `translate` utility also includes negatives of each.
